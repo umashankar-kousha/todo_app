@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+.bg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #e8eaf6;
+  font-family: sans-serif, "robot";
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+  padding: 40px 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: #1a1a1a;
+  font-size: 16px;
+}
+
+.input-task {
+  background: #ffffff;
+  border: 1px solid #e8eaf6;
+  outline: none;
+  border-radius: 5px;
+  padding: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.input-task::placeholder {
+  color: #999999;
+}
+
+.add-btn {
+  background-color: #0bba2e;
+  color: #ffffff;
+  padding: 5px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+}
+
+.add-btn:hover {
+  cursor: pointer;
+  background-color: #089e27;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0px;
+  max-height: 200px;
+  overflow-y: scroll;
+}
+
+.todo-item {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.checkbox-container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+input[type="checkbox"] {
+  width: 10px;
+  height: 10px;
+}
+
+input[type="checkbox"]:hover {
+  cursor: pointer;
+}
+
+.task {
+  font-size: 9px;
+  margin-left: 5px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.task-completed {
+  color: #999999;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  padding: 5px;
+  font-size: 16px;
+  background-color: transparent;
+  border: none;
+}
+
+.delete-btn:hover {
+  cursor: pointer;
+}
+
+.reset-btn {
+  background-color: #94663b;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin: auto;
+  font-size: 12px;
+}
+
+.reset-btn:hover {
+  cursor: pointer;
+  color: #7a5130;
+}
